@@ -1,0 +1,44 @@
+{
+  "workflow_id": "greeting_app_workflow",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "6985f630be25d4e8c204523b",
+      "agent_name": "Greeting Agent",
+      "agent_type": "Single",
+      "node_id": "greeting_agent",
+      "description": "Generates personalized greetings based on user's name and current time of day, engages in friendly light conversation, maintains warm and welcoming tone"
+    }
+  ],
+  "workflow_nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "greeting_agent",
+      "type": "Agent",
+      "label": "Greeting Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985f630be25d4e8c204523b"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Greeting Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "workflow_edges": [
+    {
+      "source": "input_node",
+      "target": "greeting_agent"
+    },
+    {
+      "source": "greeting_agent",
+      "target": "output_node"
+    }
+  ]
+}
